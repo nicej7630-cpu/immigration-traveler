@@ -44,4 +44,12 @@
 - [x] Make the directory responsive, searchable/filterable, accessible, and clearly independent from NIS.
 - [x] Keep `client/public/manus-routes.json` synchronized with implemented pages.
 - [x] Validate changed code with TypeScript, static build, automated tests, and HTTP/route checks.
-- [ ] Save the finished source to the requested GitHub repository and publish the website publicly. The project is still bound to a Manus-managed Git repository, and the supported workflow cannot attach it to the existing GitHub repository; resolve the destination without overwriting or creating an unapproved duplicate.
+- [x] Preserve this public GitHub repository and its existing history while adding the approved Manus sign-in and account source; keep unrelated repository files intact.
+- [ ] Publish the server-backed website and select Public on the publish result card; the GitHub repository being public does not make the hosted website public.
+
+## Manus customer sign-in and self-only account dashboard — implemented
+- [x] Use Manus OAuth for new and returning users; do not collect a separate app password.
+- [x] Keep public travel and NIS guidance available without sign-in, and add `/login` and `/dashboard` routes.
+- [x] Bind OAuth state/session to this project, use a fixed dashboard redirect, expose only the current user's name, email and member-since date, and provide sign-out.
+- [x] Explain that the account does not yet include application tracking, orders, document storage or premium downloads.
+- [x] Unknown `/api/*` routes return JSON 404 before SPA fallback; automated tests, type check and build passed after final hardening.

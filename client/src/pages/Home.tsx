@@ -196,6 +196,7 @@ export default function Home() {
             <a href="#plan" onClick={closeMenu}>Plan your trip</a>
             <a href="#official-sources" onClick={closeMenu}>Official sources</a>
             <a href="#about" onClick={closeMenu}>About</a>
+            <a href="/login" onClick={closeMenu}>Sign in</a>
             <a className="header-cta" href="#plan" onClick={closeMenu}>
               Start planning <ArrowUpRight size={15} aria-hidden="true" />
             </a>

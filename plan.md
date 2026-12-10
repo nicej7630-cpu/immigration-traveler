@@ -13,7 +13,7 @@ Every selected topic must have a clear header and sections for updates/newslette
 - Provide a short overview, a verified-versus-illustrative notice, searchable/selectable topic cards, and topic detail panels with Header, About, Updates, and Documents areas.
 - Add only source-backed organizational/rank and location notes where research verifies them; otherwise direct users to official NIS channels.
 - Add a modest navigation link from the current homepage to the directory and a way back. Preserve current dark visual system on the homepage; use a restrained NIS-inspired green/white palette within the separate directory while clearly stating that this is an independent information project and not an official NIS site.
-- No database, login, personal profile records, or additional third-party dependencies are required. Directory search/filtering is client-side.
+- Directory search/filtering remains client-side. The user later explicitly approved a separate Manus sign-in and account milestone that uses the existing backend and database; do not collect a separate app password.
 
 ## Project structure
 
@@ -30,4 +30,12 @@ Reuse the existing project's visual identity rather than redesigning Immigration
 
 ## Dependencies and serving
 
-Use existing React, TypeScript, Wouter, Lucide icons, and CSS only. The project is a static Vite website with runtime port 3000; no server, database, or external API is needed. Keep the route manifest synchronized with source and verify TypeScript, static build, and HTTP/route responses before saving the finished changes only to the user's intended GitHub destination.
+The user approved enabling server/database capabilities for the account milestone. Keep the Vite/React static frontend build at `dist/public`, serve it with the existing Express application, and route `/api/*` to Express before SPA fallback. Preserve `/api/health` and OAuth/tRPC endpoints; unknown API paths return JSON 404. Keep the route manifest synchronized with React routes and verify TypeScript, tests, production build and HTTP responses before publishing.
+
+## Manus account milestone
+
+Use the existing Manus OAuth/session integration and existing `users` table. New and returning visitors continue through Manus; do not create a standalone password system. The homepage and five-topic NIS directory remain public. Add `/login` and `/dashboard`; after project-validated, state-validated sign-in, redirect to the fixed dashboard. Only display the signed-in user's name, email and member-since date; expose no OAuth ID, DB ID, role, login method or last-sign-in data. Include sign-out and clearly disclose that there is no application tracking, order processing, document vault or premium delivery in this release. Do not introduce payment flows or gather immigration documents.
+
+## Delivery boundaries
+
+The account implementation is preserved in this public GitHub repository and in a separate Manus-managed checkpoint, with each repository's history kept intact. Publishing is distinct from GitHub visibility: the website remains owner-only until the user chooses Public on the publish result card. The existing `immigrationtraveler.org` is unconnected; do not purchase another domain or change DNS without an explicit request.

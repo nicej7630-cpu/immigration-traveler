@@ -60,3 +60,33 @@ describe("auth.logout", () => {
     });
   });
 });
+
+describe("auth.me", () => {
+  it("returns null for a visitor without a session", async () => {
+    const caller = appRouter.createCaller({
+      user: null,
+      req: { protocol: "https", headers: {} } as TrpcContext["req"],
+      res: {} as TrpcContext["res"],
+    });
+
+    await expect(caller.auth.me()).resolves.toBeNull();
+  });
+
+  it("returns only the current user's basic profile fields", async () => {
+    const { ctx } = createAuthContext();
+    const caller = appRouter.createCaller(ctx);
+
+    const profile = await caller.auth.me();
+
+    expect(profile).toMatchObject({
+      name: "Sample User",
+      email: "sample@example.com",
+    });
+    expect(profile).toHaveProperty("createdAt");
+    expect(profile).not.toHaveProperty("id");
+    expect(profile).not.toHaveProperty("openId");
+    expect(profile).not.toHaveProperty("role");
+    expect(profile).not.toHaveProperty("loginMethod");
+    expect(profile).not.toHaveProperty("lastSignedIn");
+  });
+});

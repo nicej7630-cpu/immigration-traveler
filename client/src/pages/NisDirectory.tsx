@@ -52,6 +52,7 @@ export default function NisDirectory() {
         <a className="nis-back-link" href="/" aria-label="Back to Immigration Traveler">
           <ArrowLeft size={16} aria-hidden="true" /> Immigration Traveler
         </a>
+        <a className="nis-account-link" href="/login">Sign in</a>
         <a className="nis-official-link" href="https://immigration.gov.ng/" target="_blank" rel="noreferrer">
           Official NIS website <ExternalIcon />
         </a>

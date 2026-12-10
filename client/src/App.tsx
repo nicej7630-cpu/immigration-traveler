@@ -6,6 +6,8 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 import NisDirectory from "./pages/NisDirectory";
+import Login from "./pages/Login";
+import AccountDashboard from "./pages/AccountDashboard";
 
 // NOTE: About pages
 // - When the app has many pages, lazy-load them instead of importing each one above:
@@ -19,6 +21,8 @@ function Router() {
     <Switch>
       <Route path={"/"} component={Home} />
       <Route path={"/nis"} component={NisDirectory} />
+      <Route path={"/login"} component={Login} />
+      <Route path={"/dashboard"} component={AccountDashboard} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
