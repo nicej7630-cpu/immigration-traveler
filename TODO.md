@@ -45,7 +45,7 @@
 - [x] Keep `client/public/manus-routes.json` synchronized with implemented pages.
 - [x] Validate changed code with TypeScript, static build, automated tests, and HTTP/route checks.
 - [x] Preserve this public GitHub repository and its existing history while adding the approved Manus sign-in and account source; keep unrelated repository files intact.
-- [ ] Publish the server-backed website and select Public on the publish result card; the GitHub repository being public does not make the hosted website public.
+- [x] Publish the server-backed website and make it public; verified live at https://ngpath-i3bvfxqj.manus.space. The GitHub repository's visibility is separate from website visibility.
 
 ## Manus customer sign-in and self-only account dashboard — implemented
 - [x] Use Manus OAuth for new and returning users; do not collect a separate app password.
