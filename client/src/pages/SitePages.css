@@ -20,3 +20,8 @@
 .site-shell .sp-check input{width:auto;margin-top:4px}
 .site-shell .sp-status{margin-top:14px;font-size:14px;color:var(--it-text)}
 @media (max-width:640px){.site-shell .sp-wrap{width:calc(100% - 36px);padding-top:36px}}
+.site-shell .sp-tick{list-style:none;margin-left:0}
+.site-shell .sp-tick li{margin-top:4px}
+.site-shell .sp-tick .sp-check{margin-top:6px}
+.site-shell .sp-progress{height:8px;border-radius:999px;background:rgba(255,255,255,.08);margin-top:14px;overflow:hidden}
+.site-shell .sp-progress-bar{height:100%;background:linear-gradient(90deg,var(--it-green-deep),var(--it-green));border-radius:999px;transition:width .3s ease}
