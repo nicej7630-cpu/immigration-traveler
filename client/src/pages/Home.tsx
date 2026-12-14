@@ -212,6 +212,7 @@ export default function Home() {
               src="/manus-storage/public/async-images/T0nLQgT63ay0GIzHDojxZa/image-1.webp"
               alt=""
               fetchPriority="high"
+              onError={(e) => { e.currentTarget.style.display = "none"; }}
             />
           </div>
           <div className="hero-noise" aria-hidden="true" />
