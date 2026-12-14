@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { nisTopics } from "@/data/nisDirectory";
 import "./NisDirectory.css";
+import { SITE_BASE, STATIC_SITE } from "@/lib/site";
 
 function ExternalIcon() {
   return <ArrowUpRight aria-hidden="true" size={15} strokeWidth={1.8} />;
@@ -49,10 +50,10 @@ export default function NisDirectory() {
   return (
     <main className="nis-directory" id="top">
       <div className="nis-topline">
-        <a className="nis-back-link" href="/" aria-label="Back to Immigration Traveler">
+        <a className="nis-back-link" href={SITE_BASE} aria-label="Back to Immigration Traveler">
           <ArrowLeft size={16} aria-hidden="true" /> Immigration Traveler
         </a>
-        <a className="nis-account-link" href="/login">Sign in</a>
+        {!STATIC_SITE && <a className="nis-account-link" href={`${SITE_BASE}login`}>Sign in</a>}
         <a className="nis-official-link" href="https://immigration.gov.ng/" target="_blank" rel="noreferrer">
           Official NIS website <ExternalIcon />
         </a>
@@ -204,7 +205,7 @@ export default function NisDirectory() {
         </section>
 
         <footer className="nis-footer">
-          <a className="nis-back-link" href="/"><ArrowLeft size={15} aria-hidden="true" /> Back to Immigration Traveler</a>
+          <a className="nis-back-link" href={SITE_BASE}><ArrowLeft size={15} aria-hidden="true" /> Back to Immigration Traveler</a>
           <span>Independent directory · Verify current information with NIS</span>
           <a href="https://immigration.gov.ng/" target="_blank" rel="noreferrer">Nigeria Immigration Service <ExternalIcon /></a>
         </footer>
