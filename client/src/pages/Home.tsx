@@ -19,6 +19,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import "./Home.css";
+import { SITE_BASE, STATIC_SITE } from "@/lib/site";
 
 type Guide = {
   title: string;
@@ -191,12 +192,12 @@ export default function Home() {
             aria-label="Main navigation"
           >
             <a href="#guides" onClick={closeMenu}>Nigeria guides</a>
-            <a href="/nis" onClick={closeMenu}>NIS directory</a>
+            <a href={`${SITE_BASE}nis`} onClick={closeMenu}>NIS directory</a>
             <a href="#visa-residency" onClick={closeMenu}>Visa &amp; residency</a>
             <a href="#plan" onClick={closeMenu}>Plan your trip</a>
             <a href="#official-sources" onClick={closeMenu}>Official sources</a>
             <a href="#about" onClick={closeMenu}>About</a>
-            <a href="/login" onClick={closeMenu}>Sign in</a>
+            {!STATIC_SITE && <a href={`${SITE_BASE}login`} onClick={closeMenu}>Sign in</a>}
             <a className="header-cta" href="#plan" onClick={closeMenu}>
               Start planning <ArrowUpRight size={15} aria-hidden="true" />
             </a>
@@ -402,7 +403,7 @@ export default function Home() {
               </article>
             </div>
 
-            <aside className="visa-residence-note" aria-label="CERPAC and e-CERPAC guidance">
+             <aside className="visa-residence-note" aria-label="CERPAC and e-CERPAC guidance">
               <span className="visa-residence-icon"><ShieldCheck size={21} aria-hidden="true" /></span>
               <div>
                 <span className="visa-detail-label">Residence permits: check your class-specific sequence</span>
@@ -579,7 +580,7 @@ export default function Home() {
           <p>Thoughtful planning for the road to Nigeria.</p>
           <div className="footer-links">
             <a href="#guides">Guides</a>
-            <a href="/nis">NIS directory</a>
+            <a href={`${SITE_BASE}nis`}>NIS directory</a>
             <a href="#plan">Checklist</a>
             <a href="#official-sources">Official sources</a>
             <a href={officialImmigration} target="_blank" rel="noreferrer">Nigeria Immigration Service <ExternalArrow /></a>
