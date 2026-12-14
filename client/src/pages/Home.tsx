@@ -157,7 +157,7 @@ export default function Home() {
     <div className="site-shell" id="top">
       <div className="announcement-bar">
         <span className="announcement-dot" aria-hidden="true" />
-        <span>Independent Nigeria travel & immigration information</span>
+        <span>Plan your Nigeria journey step by step</span>
         <a href="#official-sources">
           Start with official sources <ArrowRight size={14} aria-hidden="true" />
         </a>
@@ -241,7 +241,7 @@ export default function Home() {
               </div>
               <div className="hero-assurance">
                 <ShieldCheck size={17} aria-hidden="true" />
-                <span>Independent guide. Official links. No promises or shortcuts.</span>
+                <span>Your clear, friendly guide to visiting or moving to Nigeria</span>
               </div>
             </div>
             <div className="hero-side-note" aria-hidden="true">
@@ -398,7 +398,7 @@ export default function Home() {
                     The NIS category list is a starting point, not an approval or a general settlement entitlement. Requirements and application instructions can change.
                   </p>
                 </div>
-                <div className="visa-route-links">
+                  <div className="visa-route-links">
                   <a className="visa-source-link" href="https://immigration.gov.ng/?echo_kb_faq=which-visa-categories-fall-under-permanent-visas" target="_blank" rel="noreferrer">NIS permanent visa categories <ExternalArrow /></a>
                   <a className="visa-source-link" href="https://immigration.gov.ng/nigerian-visa/" target="_blank" rel="noreferrer">NIS visa classes <ExternalArrow /></a>
                   <a className="visa-source-link" href="https://visa.immigration.gov.ng/" target="_blank" rel="noreferrer">Official visa application portal <ExternalArrow /></a>
@@ -422,7 +422,7 @@ export default function Home() {
             </aside>
 
             <p className="visa-disclaimer">
-              This is independent planning information, not legal advice or a government decision. Requirements may change and can depend on nationality, purpose, duration and individual circumstances. Confirm current documents, fees and steps directly with the Nigeria Immigration Service or the relevant Nigerian embassy/consulate before applying. This website does not submit applications or collect immigration documents.
+              This is planning information to help you prepare. Requirements change and depend on your nationality, purpose and duration, so confirm the latest documents, fees and steps directly with the Nigeria Immigration Service or the relevant Nigerian embassy/consulate before applying. This website does not submit applications or collect immigration documents.
             </p>
           </div>
         </section>
@@ -568,7 +568,7 @@ export default function Home() {
               <a className="button button-text" href={officialImmigration} target="_blank" rel="noreferrer">Visit Nigeria Immigration Service <ExternalArrow /></a>
             </div>
             <p className="closing-disclaimer">
-              Immigration Traveler is an independent information guide. It is not a government service and does not provide legal advice. Requirements change; verify details with official authorities.
+              Ready to plan your trip? Start with the checklist, then confirm each step on the official NIS site. Requirements change, so always check the latest version.
             </p>
           </div>
         </section>
@@ -595,7 +595,7 @@ export default function Home() {
         </div>
         <div className="site-container footer-bottom">
           <span>© {new Date().getFullYear()} Immigration Traveler</span>
-          <span>Independent information · Verify with official sources</span>
+          <span>Plan with confidence · Always check the latest official guidance</span>
           <a href="#top">Back to top <ArrowUpRight size={14} aria-hidden="true" /></a>
         </div>
       </footer>
@@ -636,7 +636,7 @@ export default function Home() {
               ))}
             </ul>
             <p className="dialog-disclaimer">
-              This preview is a planning aid, not a visa category, eligibility assessment, or legal advice.
+              A quick planning aid to help you prepare your questions and documents.
             </p>
             <a className="button button-primary dialog-source" href={officialImmigration} target="_blank" rel="noreferrer">
               Check the official NIS site <ExternalArrow />
