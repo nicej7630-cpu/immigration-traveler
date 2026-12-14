@@ -1,0 +1,23 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Arial,sans-serif;background:radial-gradient(900px 500px at 10% -10%,rgba(125,211,252,.18),transparent 60%),#0A0F1E;color:#EEF2FF;line-height:1.65;min-height:100vh}
+header{border-bottom:1px solid rgba(255,255,255,.14);background:rgba(10,15,30,.9)}
+.bar{max-width:880px;margin:0 auto;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.bar a.brand{color:#EEF2FF;text-decoration:none;font-weight:800}
+.bar nav a{color:#A7B0CF;text-decoration:none;margin-left:14px;font-size:14px}
+main{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:30px;font-weight:800;margin-bottom:8px}
+h2{font-size:20px;margin:26px 0 8px;color:#7DD3FC}
+p,li{color:#D8DEF5;margin-top:8px}
+ul{margin-left:22px}
+a{color:#7DD3FC}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px;margin-top:16px}
+.notice{background:rgba(253,230,138,.08);border:1px solid rgba(253,230,138,.35);color:#FEF3C7;border-radius:14px;padding:14px 16px;margin-top:16px;font-size:14px}
+label{display:block;margin-top:14px;font-weight:600;font-size:14px}
+input,select,textarea{width:100%;margin-top:6px;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#111830;color:#EEF2FF;font:inherit}
+textarea{min-height:120px}
+button{margin-top:18px;padding:13px 22px;border:0;border-radius:999px;background:#7DD3FC;color:#082032;font-weight:800;font-size:15px;cursor:pointer}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin-top:14px}
+.check input{width:auto;margin-top:4px}
+.chk li{margin-top:6px}
+.tg{display:inline-block;margin-top:6px;padding:11px 18px;border-radius:999px;background:#229ED9;color:#fff;text-decoration:none;font-weight:700}
+footer{margin-top:34px;color:#A7B0CF;font-size:13px;border-top:1px solid rgba(255,255,255,.14);padding-top:14px}
