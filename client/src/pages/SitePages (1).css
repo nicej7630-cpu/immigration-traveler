@@ -1,0 +1,22 @@
+/* Content styles for the Apply, Contact, Terms and Privacy pages. They use the homepage colours. */
+.site-shell .sp-wrap{width:min(880px,calc(100% - 64px));margin:0 auto;padding:56px 0 72px}
+.site-shell .sp-title{font-family:'Manrope',sans-serif;font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.03em;color:var(--it-text);line-height:1.1}
+.site-shell .sp-intro{margin-top:14px;color:var(--it-muted);font-size:16px;max-width:720px}
+.site-shell .sp-wrap h2{font-family:'Manrope',sans-serif;font-size:19px;margin:32px 0 8px;color:var(--it-green)}
+.site-shell .sp-wrap p,.site-shell .sp-wrap li{color:#d6ddd5;margin-top:8px}
+.site-shell .sp-wrap ul{margin-left:22px}
+.site-shell .sp-wrap a{color:var(--it-blue);text-decoration:underline;text-underline-offset:3px}
+.site-shell .sp-card{background:var(--it-panel);border:1px solid var(--it-line);border-radius:20px;padding:22px;margin-top:18px;box-shadow:0 22px 44px rgba(0,0,0,.28)}
+.site-shell .sp-card h2{margin-top:0}
+.site-shell .sp-btn{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:999px;background:var(--it-green);color:#0b120d;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.site-shell .sp-btn:disabled{opacity:.6;cursor:not-allowed}
+.site-shell .sp-btn.tg{background:#229ED9;color:#fff}
+.site-shell .sp-note{background:rgba(226,201,140,.08);border:1px solid rgba(226,201,140,.35);color:#f4e7c4;border-radius:16px;padding:14px 16px;margin-top:22px;font-size:14px}
+.site-shell .sp-muted{color:var(--it-soft);font-size:14px}
+.site-shell .sp-form label{display:block;margin-top:16px;font-weight:600;font-size:14px;color:var(--it-text)}
+.site-shell .sp-form input:not([type="checkbox"]),.site-shell .sp-form select,.site-shell .sp-form textarea{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid var(--it-line-bright);background:#0b100d;color:var(--it-text);font:inherit}
+.site-shell .sp-form textarea{min-height:120px}
+.site-shell .sp-check{display:flex !important;gap:10px;align-items:flex-start;font-size:14px;margin-top:14px;font-weight:400 !important}
+.site-shell .sp-check input{width:auto;margin-top:4px}
+.site-shell .sp-status{margin-top:14px;font-size:14px;color:var(--it-text)}
+@media (max-width:640px){.site-shell .sp-wrap{width:calc(100% - 36px);padding-top:36px}}
