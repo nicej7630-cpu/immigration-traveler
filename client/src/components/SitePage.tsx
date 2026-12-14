@@ -66,7 +66,7 @@ export default function SitePage({ title, intro, current, children }: Props) {
         </div>
         <div className="site-container footer-bottom">
           <span>© {new Date().getFullYear()} Immigration Traveler</span>
-          <span>An independent travel guide · Check requirements with official sources</span>
+          <span>Plan your journey to Nigeria with confidence</span>
           <a href="#top">Back to top <ArrowUpRight size={14} aria-hidden="true" /></a>
         </div>
       </footer>
