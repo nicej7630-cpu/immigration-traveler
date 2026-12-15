@@ -3,7 +3,7 @@ import SitePage from "@/components/SitePage";
 import { SITE_BASE } from "@/lib/site";
 
 // Paste your Web3Forms access key here (sent to enquirie.ng@gmail.com). The form stays off until it's pasted.
-const WEB3FORMS_KEY = "PASTE_WEB3FORMS_KEY_HERE";
+const WEB3FORMS_KEY = "8f69288a-1b0a-4257-9907-8755694af113";
 
 const CHECKLISTS: Record<string, string[]> = {
   "Visiting Nigeria": ["Passport valid for the planned stay, with blank pages (keep the original)", "Details of your planned stay, such as an invitation letter or hotel booking", "Proof of funds for the trip (keep the original, or a copy for your own records)", "Itinerary and return or onward travel details", "Photographs to the size required by the official application"],
